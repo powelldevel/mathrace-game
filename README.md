@@ -13,7 +13,7 @@ This is a focused frontend project. It does not use AI, a backend, online multip
 
 ## Run locally
 
-Requires Node.js 20 or newer.
+Requires Node.js 22.
 
 ```bash
 npm ci
